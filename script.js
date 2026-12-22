@@ -94,7 +94,7 @@ function celebrate() {
         });
     }
 
-    alert("🎉 HAPPY BIRTHDAY MEGUMI! 💙✨");
+    alert("🎉 HAPPY BIRTHDAY MEGUMI IN JUJUSTU KAISEN HERO! 💙✨");
 }
 
 window.addEventListener("resize", () => {
